@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plot Area Calculator</title>
+<meta name="claude:search" content="A phone-style plot area calculator for irregular land. Type the sides of a plot, four sides by direction, up to ten sides with diagonals, or an L or stepped shape with square corners, and get the area in square feet, yards, metres, cents, guntha and acres with a scale sketch on survey paper. It also says whether the plot is Gaumukhi (cow-faced) or Shermukhi (lion-faced) and checks the road direction, corners and proportions. Also called an irregular plot area calculator or site measurement tool.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
+<style>
+/* VOICE pocket tool for plot buyers and brokers: plain words, exact numbers, one thumb
+   IDEA the hand-drawn site sketch on squared survey paper that comes with a sale deed
+   PICTURE the live plot drawn to scale: road strip, side lengths, square-corner marks, north arrow, scale bar
+   COLOUR crimson brand bar, survey paper band, khaki plot with ink outline; teal for cow-faced, saffron for lion-faced
+   TYPE Archivo, condensed for the big figures
+   LAYOUT app bar, paper band with area + sketch + verdict, measurements, verdict detail, units, method, 320 x 50 ad strip; phone frame with notes on wide screens */
+:root{color-scheme:light dark;
+  --desk:light-dark(#e6e3da,#07090c);--bezel:light-dark(#161a1f,#2b3138);
+  --bg:light-dark(#ffffff,#0f1317);--card:light-dark(#f4f2ec,#181d23);
+  --ink:light-dark(#16191d,#e9edf1);--mute:light-dark(#5b6168,#9aa3ad);--line:light-dark(#dcd8cd,#2b3138);
+  --acc:light-dark(#b0003f,#ff7aa2);--on-acc:light-dark(#ffffff,#2a0010);--acc-bg:light-dark(#fde8ef,#3a1420);
+  --brand:linear-gradient(270deg,#d5004c 54.84%,#7d002c);
+  --paper:light-dark(#f8f6ef,#121a22);--grid:light-dark(rgba(40,80,130,.11),rgba(150,185,225,.08));
+  --plot:light-dark(#ecdcae,#3b3420);--plot-ln:light-dark(#3f3312,#ecdcae);--road:light-dark(#4b5159,#3a424b);
+  --cow:light-dark(#0f766e,#5eead4);--cow-bg:light-dark(#e3f4f1,#0f2a28);
+  --lion:light-dark(#b45309,#fbbf24);--lion-bg:light-dark(#fdf0e1,#33240c);
+  --even:light-dark(#1d4ed8,#93c5fd);--even-bg:light-dark(#e8eefc,#16213a);
+  --warn:light-dark(#8a4b00,#f2b563);--bad:light-dark(#c62828,#ff8a80);--adbg:light-dark(#f5f4f0,#13171b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--desk);color:var(--ink);font:16px/1.5 Archivo,"Segoe UI",system-ui,sans-serif;overflow:hidden}
+h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance;letter-spacing:-.02em}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.stage{height:100%;display:flex;align-items:center;justify-content:center;gap:64px}
+.notes{display:none;max-width:360px}
+.notes h1{font-size:46px;font-weight:800;font-stretch:85%}
+.notes p{margin:14px 0 22px;color:var(--mute)}
+.facts{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:9px 0;border-bottom:1px solid var(--line);color:var(--mute);font-size:15px}
+.facts b{color:var(--ink)}
+.app{position:relative;width:100%;height:100%;display:flex;flex-direction:column;background:var(--bg);overflow:hidden}
+.abar{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 16px;background:var(--brand);color:#fff}
+.abar :focus-visible{outline-color:#fff}
+.brand{display:grid;gap:3px}
+.brand img{display:block;height:24px;width:auto}
+.brand span{font-size:13px;font-weight:700;color:rgba(255,255,255,.9)}
+.tb{min-height:44px;padding:0 16px;border:0;border-radius:10px;background:rgba(255,255,255,.16);color:#fff;font-weight:700;cursor:pointer}
+.tb:hover{background:rgba(255,255,255,.28)}
+.mid{position:relative;flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden}
+.scr{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px}
+.band{padding:16px 0 14px;background-color:var(--paper);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:16px 16px;border-bottom:1px solid var(--line)}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.ans{font-size:clamp(32px,9vw,44px);font-weight:800;font-stretch:85%;line-height:1.02;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.sub{margin-top:4px;color:var(--mute);font-size:15px;font-variant-numeric:tabular-nums}
+.badge{flex:none;margin-top:4px;padding:4px 10px;border-radius:14px;border:1px solid var(--line);background:var(--bg);font-size:13px;font-weight:700;white-space:nowrap}
+.badge.est{border-color:var(--warn);color:var(--warn)}
+.fig{position:relative;height:clamp(260px,74vw,320px);margin-top:6px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.msg{position:absolute;inset:12px;display:grid;place-content:center;gap:6px;text-align:center;padding:16px;border:2px dashed var(--line);border-radius:14px;color:var(--mute)}
+.msg b{color:var(--ink);font-size:18px}
+.msg.bad{border-color:var(--bad)}.msg.bad b{color:var(--bad)}
+.sk text{font-family:Archivo,"Segoe UI",system-ui,sans-serif}
+.sk .pl{fill:var(--plot);stroke:var(--plot-ln);stroke-width:2.5;stroke-linejoin:round}
+.sk .rd{fill:var(--road)}
+.sk .rc{fill:none;stroke:#fff;stroke-width:1.5;stroke-dasharray:7 6;opacity:.75}
+.sk .rt{fill:#fff;font-size:13px;font-weight:700}
+.sk .dg{fill:none;stroke:var(--plot-ln);stroke-width:1.5;stroke-dasharray:5 5;opacity:.7}
+.sk .sq{fill:none;stroke:var(--plot-ln);stroke-width:1.5}
+.sk .lb{fill:var(--ink);font-size:14px;font-weight:750;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.sk .lb.in{stroke:var(--plot)}
+.sk .an{fill:var(--plot-ln);font-size:12px;font-weight:650}
+.sk .cn{fill:var(--acc);font-size:13px;font-weight:800;paint-order:stroke;stroke:var(--paper);stroke-width:4px;stroke-linejoin:round}
+.sk .dl{fill:var(--mute);font-size:12px;font-weight:650;paint-order:stroke;stroke:var(--plot);stroke-width:4px;stroke-linejoin:round}
+.sk .na{fill:var(--ink)}.sk .nt{fill:var(--ink);font-size:13px;font-weight:800}
+.sk .sb{fill:none;stroke:var(--mute);stroke-width:1.5}.sk .st{fill:var(--mute);font-size:12px;font-weight:650}
+.pill{display:flex;align-items:center;gap:10px;margin-top:8px;padding:8px 14px 8px 8px;border-radius:30px;background:var(--bg);border:2px solid var(--c,var(--line));color:var(--ink)}
+.pill svg{flex:none;width:40px;height:40px;color:var(--c)}
+.pill b{display:block;font-size:17px;line-height:1.15;color:var(--c)}
+.pill small{display:block;font-size:14px;color:var(--mute);line-height:1.3}
+.t-cow{--c:var(--cow);--cb:var(--cow-bg)}.t-lion{--c:var(--lion);--cb:var(--lion-bg)}.t-even{--c:var(--even);--cb:var(--even-bg)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:700;text-decoration:none;cursor:pointer}
+.btn:hover{border-color:var(--mute)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn[aria-disabled=true]{opacity:.5;pointer-events:none}
+.mini{position:absolute;z-index:2;top:0;left:0;right:0;display:flex;justify-content:space-between;gap:12px;padding:10px 16px;background:var(--ink);color:var(--bg);font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;transform:translateY(-110%);transition:transform .2s}
+.mini span:last-child{overflow:hidden;text-overflow:ellipsis;opacity:.85;font-weight:600}
+.mini.on{transform:none}
+.sh{margin:26px 0 8px;font-size:22px;font-weight:800;font-stretch:90%}
+.sh3{margin:20px 0 4px;font-size:17px;font-weight:800}
+.sh3 small,.lb small{font-weight:600;color:var(--mute);font-size:14px}
+.hint{margin:0 0 10px;font-size:14px;color:var(--mute)}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;border-radius:14px;background:var(--card)}
+.seg button{min-height:44px;padding:0 6px;border:0;border-radius:10px;background:none;font-weight:700;font-size:15px;line-height:1.15;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--bg);color:var(--acc);box-shadow:0 1px 3px rgba(0,0,0,.18)}
+.urow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:12px 0 4px}
+.urow label{font-weight:700}
+select{height:44px;max-width:100%;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;cursor:pointer}
+.in{width:100%;height:48px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:18px;font-weight:650;text-align:right;font-variant-numeric:tabular-nums}
+.in:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px var(--acc-bg)}
+.in::placeholder{color:var(--mute);font-weight:400;font-size:15px}
+.cross{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-areas:". n ." "w c e" ". s .";gap:8px;align-items:end;margin:6px 0 4px}
+.cross label{display:grid;gap:3px;font-size:14px;font-weight:700;color:var(--mute);text-align:center}
+.cross .in{text-align:center}
+.cN{grid-area:n}.cS{grid-area:s}.cW{grid-area:w}.cE{grid-area:e}
+.cC{grid-area:c;display:grid;place-items:center;align-self:center}
+.cC svg{width:72px;height:72px}
+.fld{margin-top:14px}
+.fld>.lb{display:block;font-weight:700;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-width:44px;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--card);font-weight:700;white-space:nowrap;cursor:pointer}
+.chip:hover{border-color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--on-acc)}
+.lw{display:flex;gap:8px}
+.lw select{flex:1}.lw .in{flex:0 0 130px}
+.step{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.step button{width:48px;height:46px;border:0;background:var(--card);font-size:22px;font-weight:700;cursor:pointer}
+.step button:disabled{opacity:.4;cursor:default}
+.step output{min-width:52px;text-align:center;font-size:19px;font-weight:800}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,140px);align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
+.row.r3{grid-template-columns:minmax(0,1fr) minmax(0,108px) auto}
+.row>label{display:grid;gap:1px;cursor:pointer}
+.row>label b{font-size:16px}
+.row>label small{font-size:13px;line-height:1.3;color:var(--mute)}
+.io{display:flex;align-items:center;gap:4px}
+.io span{font-size:13px;font-weight:800;color:var(--acc);width:14px;text-align:center}
+.io button{min-width:44px;height:44px;padding:0 8px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:14px;font-weight:700;cursor:pointer}
+.io button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.ex{margin-top:18px;padding:12px;border-radius:14px;background:var(--card)}
+.ex .lb{display:block;margin-bottom:8px;font-size:14px;font-weight:700;color:var(--mute)}
+.ex .chip{background:var(--bg)}
+.vc{border:2px solid var(--c);border-radius:18px;overflow:hidden}
+.vh2{display:flex;align-items:center;gap:14px;padding:14px 16px;background:var(--cb)}
+.vh2 svg{flex:none;width:60px;height:60px;color:var(--c)}
+.vh2 h3{font-size:24px;font-weight:800;font-stretch:90%;color:var(--c)}
+.vh2 p{margin:3px 0 0;font-size:15px;color:var(--ink)}
+.vb{padding:14px 16px 16px}
+.vb>p{margin:0 0 12px}
+.bars{display:grid;gap:8px;margin-bottom:14px}
+.bar{display:grid;grid-template-columns:96px minmax(0,1fr) auto;align-items:center;gap:10px;font-size:14px}
+.bar span{color:var(--mute);font-weight:650}
+.bar i{display:block;height:14px;border-radius:7px;background:var(--line)}
+.bar i::before{content:"";display:block;height:100%;width:var(--w);border-radius:7px;background:var(--c);transition:width .4s ease}
+.bar b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.uses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.use{padding:10px 12px;border-radius:12px;background:var(--card)}
+.use span{display:block;font-size:13px;color:var(--mute);font-weight:650}
+.use b{font-size:16px}
+.use.uy b{color:var(--cow)}.use.un b{color:var(--warn)}
+.chk{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.chk li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.chk svg{width:22px;height:22px;margin-top:1px}
+.chk .ok svg{color:var(--cow)}.chk .warn svg{color:var(--warn)}.chk .info svg{color:var(--even)}
+.fine{margin:12px 0 0;font-size:13px;color:var(--mute)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td{padding:9px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{padding-left:0;color:var(--mute)}
+.n{text-align:right;white-space:nowrap;font-weight:700;font-variant-numeric:tabular-nums}
+.how{margin:0;padding-left:20px;color:var(--ink)}
+.how li{margin:0 0 8px;font-size:15px}
+.foot{margin:0;padding:22px 0 28px;font-size:13px;color:var(--mute)}
+.ad{flex:none;display:grid;place-items:center;height:62px;background:var(--adbg);border-top:1px solid var(--line)}
+.ad div{width:320px;max-width:calc(100% - 32px);height:50px;display:grid;place-items:center;border:1px dashed var(--line);border-radius:6px;font-size:13px;color:var(--mute)}
+.toast{position:absolute;z-index:3;left:50%;bottom:76px;max-width:calc(100% - 32px);transform:translate(-50%,16px);opacity:0;padding:10px 16px;border-radius:22px;background:var(--ink);color:var(--bg);font-size:14px;font-weight:700;pointer-events:none;transition:opacity .2s,transform .2s}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(min-width:900px) and (min-height:640px){.notes{display:block}.app{width:400px;height:min(860px,calc(100% - 48px));border:10px solid var(--bezel);border-radius:44px}}
+@media(max-width:359px){.row.r3{grid-template-columns:minmax(0,1fr) minmax(0,92px) auto}.bar{grid-template-columns:80px minmax(0,1fr) auto}.seg button{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="stage">
+  <aside class="notes">
+    <h1>Plot area calculator</h1>
+    <p>Type the sides of any plot, even an odd-shaped one, and get its area, a sketch to scale, and whether it is cow-faced or lion-faced.</p>
+    <ul class="facts">
+      <li><b>Shapes</b><span>4 sides by direction, up to 10 sides, or L and step shapes</span></li>
+      <li><b>Exact</b><span>Add corner-to-corner diagonals for the true shape</span></li>
+      <li><b>Vastu</b><span>Gaumukhi or Shermukhi, road direction, corners, proportion, cut corners</span></li>
+      <li><b>Units</b><span>Sq ft, sq yd, sq m, cent, guntha, acre</span></li>
+      <li><b>Share</b><span>Copy, or send on WhatsApp</span></li>
+    </ul>
+  </aside>
+  <main class="app">
+    <header class="abar">
+      <div class="brand"><img src="data:image/webp;base64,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" alt="Logo" height="24"><span>Plot area calculator</span></div>
+      <button class="tb" id="clr" type="button">Clear</button>
+    </header>
+    <div class="mid">
+      <div class="mini" id="mini" aria-hidden="true"><span id="mA"></span><span id="mB"></span></div>
+      <div class="scr" id="scr">
+        <section class="band" id="band">
+          <div class="wrap">
+            <div class="top">
+              <div><div class="ans" id="ans">–</div><div class="sub" id="sub"></div></div>
+              <span class="badge" id="badge" hidden></span>
+            </div>
+            <div class="fig" id="fig">
+              <svg class="sk" id="sk" role="img" aria-label="Sketch of the plot"></svg>
+              <div class="msg" id="msg" hidden></div>
+            </div>
+            <div class="pill" id="pill" hidden></div>
+            <div class="acts">
+              <button class="btn" id="cpa" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg>Copy</button>
+              <a class="btn" id="wa" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.4 8.4 0 0 1-12.4 7.4L3.5 20.5l1.6-4.4a8.4 8.4 0 1 1 15.4-4.5z"/></svg>WhatsApp</a>
+              <button class="btn" id="svs" type="button" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 19h16"/></svg>Save sketch</button>
+            </div>
+          </div>
+        </section>
+        <div class="wrap">
+          <h2 class="sh">Measurements</h2>
+          <div class="seg" id="seg">
+            <button type="button" data-m="four">4 sides</button>
+            <button type="button" data-m="many">More sides</button>
+            <button type="button" data-m="sq">Square corners</button>
+          </div>
+          <div class="urow"><label for="unit">Measured in</label>
+            <select id="unit"><option value="ft">Feet</option><option value="m">Metres</option><option value="yd">Yards</option></select>
+          </div>
+
+          <div id="pFour">
+            <p class="hint">One number for each side, as written on the sale deed or layout plan. Decimals work: 40.5 is 40 ft 6 in.</p>
+            <div class="cross">
+              <label class="cN">North side<input class="in" id="fN" data-g="f" data-k="N" inputmode="decimal" autocomplete="off" placeholder="Length"></label>
+              <label class="cW">West side<input class="in" id="fW" data-g="f" data-k="W" inputmode="decimal" autocomplete="off" placeholder="Length"></label>
+              <div class="cC" id="cC" aria-hidden="true"></div>
+              <label class="cE">East side<input class="in" id="fE" data-g="f" data-k="E" inputmode="decimal" autocomplete="off" placeholder="Length"></label>
+              <label class="cS">South side<input class="in" id="fS" data-g="f" data-k="S" inputmode="decimal" autocomplete="off" placeholder="Length"></label>
+            </div>
+            <div class="fld"><span class="lb" id="roadL">Road is on the</span><div class="chips" id="roadC" role="group" aria-labelledby="roadL"></div></div>
+            <div class="fld"><span class="lb" id="road2L">Second road <small>corner plot</small></span><div class="chips" id="road2C" role="group" aria-labelledby="road2L"></div></div>
+            <div class="fld"><span class="lb">Diagonal <small>optional, for the exact shape</small></span>
+              <div class="lw"><label class="vh" for="dk">Diagonal between</label><select id="dk"><option value="a">SW to NE corner</option><option value="b">SE to NW corner</option></select>
+                <label class="vh" for="fD">Diagonal length</label><input class="in" id="fD" data-g="f" data-k="diag" inputmode="decimal" autocomplete="off" placeholder="Length"></div>
+              <p class="hint" style="margin-top:6px">Stretch a tape from corner to corner across the plot. Without it, the sketch assumes balanced corners.</p>
+            </div>
+          </div>
+
+          <div id="pMany" hidden>
+            <div class="fld"><span class="lb">Number of sides</span>
+              <div class="step"><button type="button" id="mMinus" aria-label="Fewer sides">−</button><output id="mN" aria-live="polite">5</output><button type="button" id="mPlus" aria-label="More sides">+</button></div></div>
+            <div class="fld"><span class="lb" id="mFaceL">Road is on the</span><div class="chips" id="mFace" role="group" aria-labelledby="mFaceL"></div></div>
+            <p class="hint" style="margin-top:14px">Stand on the road facing the plot. Corner A is on your left and B on your right, so side 1 runs along the road. Then go round: B to C, C to D, and so on back to A. The sketch shows the letters.</p>
+            <div class="rows" id="mRows"></div>
+            <div id="mDiagW">
+              <h3 class="sh3">Diagonals from corner A <small>optional</small></h3>
+              <p class="hint">Measure from corner A to each far corner. With all of them, the shape and area are exact.</p>
+              <div class="rows" id="mDiag"></div>
+            </div>
+          </div>
+
+          <div id="pSq" hidden>
+            <div class="fld"><span class="lb">Number of sides</span>
+              <div class="step"><button type="button" id="qMinus" aria-label="Fewer sides">−</button><output id="qN" aria-live="polite">6</output><button type="button" id="qPlus" aria-label="More sides">+</button></div></div>
+            <div class="fld"><span class="lb" id="qFaceL">Road is on the</span><div class="chips" id="qFace" role="group" aria-labelledby="qFaceL"></div></div>
+            <p class="hint" style="margin-top:14px">For L, T and stepped plots where every corner is square. Start at corner A, the left corner on the road. Mark a corner "In" when it points into the plot, like the inside of an L. Leave one side blank and it is worked out for you.</p>
+            <div class="rows" id="qRows"></div>
+          </div>
+
+          <div class="ex"><span class="lb">Try an example</span><div class="chips" id="exs"></div></div>
+
+          <h2 class="sh">Cow-faced or lion-faced?</h2>
+          <div id="vc"></div>
+
+          <h2 class="sh">Area in other units</h2>
+          <table><tbody id="ut"></tbody></table>
+
+          <h2 class="sh">How it is worked out</h2>
+          <ol class="how" id="how"></ol>
+          <p class="foot">Area, sketch and angles are for planning. Before you buy, check them against the sale deed, the approved layout and a licensed surveyor. The Vastu notes follow rules commonly published in Vastu guides; they are tradition, not engineering or law.</p>
+        </div>
+      </div>
+    </div>
+    <div class="ad"><div>Ad space · 320 × 50</div></div>
+    <div class="toast" id="toast" role="status"></div>
+  </main>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const FT={ft:1,m:3.28083989501,yd:3};
+const DIRS={N:90,NE:45,E:0,SE:315,S:270,SW:225,W:180,NW:135};
+const DN={N:'North',NE:'North-East',E:'East',SE:'South-East',S:'South',SW:'South-West',W:'West',NW:'North-West'};
+const D8=['E','NE','N','NW','W','SW','S','SE'];
+const FACE8=['N','NE','E','SE','S','SW','W','NW'];
+const FOUR=['S','E','N','W'],FC=['SW','SE','NE','NW'],CARD=['N','E','S','W'];
+const LET='ABCDEFGHIJKL';
+const AU=[['Square feet','sq ft',1],['Square yards (gaj)','sq yd',9],['Square metres','sq m',10.76391041671],['Cents','cents',435.6],['Guntha','guntha',1089],['Acres','acres',43560]];
+const nf=(n,d)=>new Intl.NumberFormat('en-IN',{maximumFractionDigits:d}).format(n);
+const fA=n=>n>=100?nf(n,0):n>=10?nf(n,1):nf(n,2);
+const fU=n=>n>=1000?nf(n,0):n>=10?nf(n,1):n>=1?nf(n,2):nf(n,3);
+const fL=n=>nf(n,n>=100?1:2);
+const plain=n=>String(+n.toFixed(2));
+const near=a=>D8[Math.round((((a%360)+360)%360)/45)%8];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const ICON={
+ cow:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 15c-6-1-9-6-8-11M45 15c6-1 9-6 8-11"/><path d="M18 22c-7 0-11-3-13-7 6-1 10 1 14 4M46 22c7 0 11-3 13-7-6-1-10 1-14 4"/><path d="M19 14c5-3 21-3 26 0 2 10-1 22-3 28H22c-2-6-5-18-3-28z" fill="currentColor" fill-opacity=".14"/><ellipse cx="32" cy="48" rx="13" ry="9" fill="currentColor" fill-opacity=".14"/><circle cx="27" cy="48" r="1.7" fill="currentColor"/><circle cx="37" cy="48" r="1.7" fill="currentColor"/><circle cx="25.5" cy="26" r="1.9" fill="currentColor"/><circle cx="38.5" cy="26" r="1.9" fill="currentColor"/></svg>',
+ lion:'',
+ even:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="12" width="40" height="40" rx="2" fill="currentColor" fill-opacity=".14"/><path d="M12 22h10V12M42 12v10h10M52 42H42v10M22 52V42H12" stroke-width="1.8"/></svg>'};
+{const m=[...Array(24)].map((_,i)=>{const a=i*Math.PI/12,r=i%2?23:29.5;return`${(32+r*Math.sin(a)).toFixed(1)},${(33-r*Math.cos(a)).toFixed(1)}`}).join(' ');
+ ICON.lion=`<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="${m}" fill="currentColor" fill-opacity=".22" stroke-width="2"/><circle cx="21" cy="20" r="4.5"/><circle cx="43" cy="20" r="4.5"/><circle cx="32" cy="34" r="15" fill="var(--bg)"/><circle cx="26.5" cy="30" r="1.9" fill="currentColor"/><circle cx="37.5" cy="30" r="1.9" fill="currentColor"/><path d="M28.5 37h7l-3.5 4z" fill="currentColor"/><path d="M32 41v3m0 0c-2 2-5 2-6 0m6 0c2 2 5 2 6 0"/></svg>`;}
+const MARK={ok:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="m7.5 12.5 3 3 6-6.5"/></svg>',
+ warn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 2.5 20h19z"/><path d="M12 10v4.5M12 17.5v.1"/></svg>',
+ info:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v6M12 7.5v.1"/></svg>'};
+const MW={ok:'Good',warn:'Watch',info:'Note'};
+
+const DEF={mode:'four',unit:'ft',
+ four:{N:'58',E:'36.5',S:'60',W:'32',road:'W',road2:'',dk:'a',diag:''},
+ many:{n:5,face:'S',s:['40','50.4','28.6','27.8','48.2'],d:['67.9','65.1']},
+ sq:{n:6,face:'E',s:['40','30','20','30','20','60'],t:['o','o','i','o','o','o']}};
+const EX=[
+ ['Cow-faced',{mode:'four',unit:'ft',four:{N:'40',E:'60',S:'30',W:'60',road:'S',road2:'',dk:'a',diag:''}}],
+ ['Lion-faced',{mode:'four',unit:'ft',four:{N:'40',E:'60',S:'30',W:'60',road:'N',road2:'',dk:'a',diag:''}}],
+ ['30 × 40 site',{mode:'four',unit:'ft',four:{N:'40',E:'30',S:'40',W:'30',road:'E',road2:'',dk:'a',diag:''}}],
+ ['5 sides, exact',{mode:'many',unit:'ft',many:{n:5,face:'S',s:['40','50.4','28.6','27.8','48.2'],d:['67.9','65.1']}}],
+ ['L-shaped',{mode:'sq',unit:'ft',sq:{n:6,face:'E',s:['40','30','20','30','20','60'],t:['o','o','i','o','o','o']}}]];
+const clone=o=>JSON.parse(JSON.stringify(o));
+const arr=(a,n,v)=>{a=Array.isArray(a)?a.map(x=>typeof x==='string'?x:String(x??'')):[];while(a.length<n)a.push(v);return a.slice(0,n)};
+let st=clone(DEF);
+try{const s=JSON.parse(localStorage.getItem('plot-area-1'));if(s&&typeof s==='object'){for(const k of ['four','many','sq'])if(s[k]&&typeof s[k]==='object')Object.assign(st[k],s[k]);if(['four','many','sq'].includes(s.mode))st.mode=s.mode;if(FT[s.unit])st.unit=s.unit}}catch(e){}
+function fix(){
+  const f=st.four;for(const k of FOUR)if(typeof f[k]!=='string')f[k]='';
+  if(!FOUR.includes(f.road))f.road='W';if(!FOUR.includes(f.road2)||f.road2===f.road)f.road2='';if(f.dk!=='b')f.dk='a';if(typeof f.diag!=='string')f.diag='';
+  const m=st.many;m.n=Math.min(10,Math.max(3,parseInt(m.n)||5));if(!DIRS[m.face])m.face='S';m.s=arr(m.s,m.n,'');m.d=arr(m.d,Math.max(0,m.n-3),'');
+  const q=st.sq;q.n=Math.min(12,Math.max(4,parseInt(q.n)||6));if(q.n%2)q.n++;if(!CARD.includes(q.face))q.face='E';q.s=arr(q.s,q.n,'');q.t=arr(q.t,q.n,'o').map(t=>t==='i'?'i':'o');
+}
+fix();
+const save=()=>{try{localStorage.setItem('plot-area-1',JSON.stringify(st))}catch(e){}};
+
+/* ---------- lengths ---------- */
+function pl(s){
+  s=String(s??'').trim().replace(/,/g,'');if(!s)return null;
+  const m=s.match(/^(\d+(?:\.\d+)?)\s*(?:'|′|’|ft\.?|feet)\s*(?:(\d+(?:\.\d+)?)\s*(?:"|″|”|in\.?|inch(?:es)?)?)?$/i);
+  let v;if(m)v=+m[1]+(m[2]?+m[2]/12:0);else if(/^(\d+\.?\d*|\.\d+)$/.test(s))v=+s*FT[st.unit];else return NaN;
+  return v>0?v:NaN;
+}
+const toU=v=>v/FT[st.unit];
+const len=v=>`${fL(toU(v))} ${st.unit}`;
+
+/* ---------- geometry ---------- */
+function normalize(V){const[x0,y0]=V[0],a=Math.atan2(V[1][1]-y0,V[1][0]-x0),c=Math.cos(-a),s=Math.sin(-a);return V.map(([x,y])=>{x-=x0;y-=y0;return[x*c-y*s,x*s+y*c]})}
+function fan(s,d,nm){
+  const n=s.length,D=[0,s[0],...d,s[n-1]],V=[[0,0],[s[0],0]];let ang=0;
+  for(let k=2;k<n;k++){const a=D[k-1],b=D[k],c=s[k-1],cs=(a*a+b*b-c*c)/(2*a*b);
+    if(cs>1+1e-9||cs<-1-1e-9)return{err:`${nm[0]} to ${nm[k-1]}, ${nm[k-1]} to ${nm[k]} and ${nm[0]} to ${nm[k]} can't form a triangle: one is longer than the other two together. Check those three.`};
+    ang+=Math.acos(Math.max(-1,Math.min(1,cs)));V.push([b*Math.cos(ang),b*Math.sin(ang)])}
+  if(ang>=2*Math.PI-1e-6)return{err:'These diagonals wrap the plot round on itself. Check them.'};
+  return{V};
+}
+function cyclic(s,snm){
+  const n=s.length;let mi=0;for(let i=1;i<n;i++)if(s[i]>s[mi])mi=i;
+  const M=s[mi],rest=s.reduce((a,b)=>a+b,0)-M;
+  if(M>=rest*(1-1e-9))return{err:`The ${snm[mi]} is as long as all the other sides put together, so these sides can't close into a plot. Check the numbers.`};
+  const f=R=>s.reduce((a,x)=>a+2*Math.asin(Math.min(1,x/(2*R))),0);
+  const inside=f(M/2)>=2*Math.PI;
+  const g=inside?R=>f(R)-2*Math.PI:R=>{let t=0;for(let i=0;i<n;i++)if(i!==mi)t+=Math.asin(Math.min(1,s[i]/(2*R)));return t-Math.asin(Math.min(1,M/(2*R)))};
+  let lo=M/2,hi=M;while((inside?g(hi)>0:g(hi)<0)&&hi<1e12)hi*=2;
+  for(let i=0;i<200;i++){const mid=(lo+hi)/2,v=g(mid);if(inside?v>0:v<0)lo=mid;else hi=mid}
+  const R=(lo+hi)/2;let phi=0;const V=[];
+  for(let i=0;i<n;i++){V.push([R*Math.cos(phi),R*Math.sin(phi)]);let th=2*Math.asin(Math.min(1,s[i]/(2*R)));if(!inside&&i===mi)th=-th;phi+=th}
+  return{V:normalize(V)};
+}
+function build(){
+  const md=st.mode;
+  if(md==='four'){
+    const f=st.four,k=FOUR.indexOf(f.road),ord=[0,1,2,3].map(i=>FOUR[(k+i)%4]),cn=[0,1,2,3].map(i=>FC[(k+i)%4]);
+    const s=ord.map(d=>pl(f[d])),lbl=ord.map(d=>DN[d]),snm=ord.map(d=>DN[d]+' side');
+    const blank=ord.filter((d,i)=>s[i]===null);
+    if(blank.length===4)return{empty:'Type the four sides to draw your plot.'};
+    if(blank.length)return{empty:`Now type the ${blank.map(d=>DN[d]).join(' and ')} side${blank.length>1?'s':''}.`};
+    const bad=ord.find((d,i)=>Number.isNaN(s[i]));if(bad)return{err:`${DN[bad]} side: type a number such as 40 or 40.5.`};
+    const dg=pl(f.diag);if(Number.isNaN(dg))return{err:'Diagonal: type a number such as 72.'};
+    const r2=f.road2&&f.road2!==f.road?ord.indexOf(f.road2):-1;
+    const base={kind:'four',names:cn,lbl,s,face:f.road,roads:r2>=0?[0,r2]:[0]};
+    if(dg){
+      const i=cn.indexOf(f.dk==='a'?'SW':'SE'),a=Math.min(i,(i+2)%4);let R;
+      if(a===0)R=fan(s,[dg],cn);
+      else{R=fan([s[1],s[2],s[3],s[0]],[dg],[cn[1],cn[2],cn[3],cn[0]]);if(R.V)R.V=normalize([R.V[3],R.V[0],R.V[1],R.V[2]])}
+      if(R.err)return{err:R.err};
+      return{...base,V:R.V,exact:true,diags:[[a,a+2,dg]]};
+    }
+    const R=cyclic(s,snm);if(R.err)return{err:R.err};
+    return{...base,V:R.V,exact:false,diags:[]};
+  }
+  if(md==='many'){
+    const m=st.many,n=m.n,nm=[...LET.slice(0,n)],s=m.s.map(pl);
+    const lbl=s.map((x,i)=>`${nm[i]} to ${nm[(i+1)%n]}`),snm=s.map((x,i)=>`side ${i+1} (${lbl[i]})`);
+    const bl=s.map((x,i)=>x===null?i+1:0).filter(Boolean);
+    if(bl.length===n)return{empty:`Type the ${n} sides to draw your plot.`};
+    if(bl.length)return{empty:`Now type side${bl.length>1?'s':''} ${bl.join(', ')}.`};
+    const bad=s.findIndex(x=>Number.isNaN(x));if(bad>=0)return{err:`Side ${bad+1}: type a number such as 40 or 40.5.`};
+    const d=m.d.map(pl),bd=d.findIndex(x=>Number.isNaN(x));if(bd>=0)return{err:`Diagonal A to ${nm[bd+2]}: type a number such as 60.`};
+    const base={kind:'many',names:nm,lbl,s,face:m.face,roads:[0]},filled=d.filter(x=>x!==null).length;
+    if(n>3&&filled===d.length){const R=fan(s,d,nm);if(R.err)return{err:R.err};return{...base,V:R.V,exact:true,diags:d.map((x,i)=>[0,i+2,x])}}
+    const R=cyclic(s,snm);if(R.err)return{err:R.err};
+    return{...base,V:R.V,exact:n===3,diags:[],partial:filled>0};
+  }
+  const q=st.sq,n=q.n,nm=[...LET.slice(0,n)],s=q.s.map(pl),lbl=s.map((x,i)=>`${nm[i]} to ${nm[(i+1)%n]}`);
+  if(s.every(x=>x===null))return{empty:'Type the sides to draw your plot.'};
+  const bad=s.findIndex(x=>Number.isNaN(x));if(bad>=0)return{err:`Side ${bad+1}: type a number such as 40 or 40.5.`};
+  const no=q.t.filter(t=>t==='o').length,ni=n-no;
+  if(no-ni!==4)return{err:`The corners don't add up: ${no} "Out" and ${ni} "In". A closed plot with square corners always has 4 more "Out" corners than "In" corners.`};
+  const H=[];let h=0;for(let i=0;i<n;i++){H.push(h);h=(h+(q.t[i]==='o'?1:3))%4}
+  const DX=[1,0,-1,0],DY=[0,1,0,-1],fill=[...s],notes=[];let adj=false;
+  for(const ax of [0,1]){
+    const idx=[...Array(n).keys()].filter(i=>H[i]%2===ax),sg=i=>ax?DY[H[i]]:DX[H[i]],nmAx=ax?'front-to-back':'side-to-side';
+    const bl=idx.filter(i=>s[i]===null);
+    if(bl.length>1)return{empty:`Leave at most one ${nmAx} side blank. Blank now: sides ${bl.map(i=>i+1).join(' and ')}.`};
+    let sum=0;for(const i of idx)if(s[i]!==null)sum+=sg(i)*s[i];
+    if(bl.length){const j=bl[0],v=-sum/sg(j);if(!(v>0.001))return{err:`Side ${j+1} can't be worked out from these numbers. Check the sides and the In and Out corners.`};fill[j]=v;notes.push(`Side ${j+1} was worked out as ${len(v)}.`)}
+    else if(Math.abs(sum)>1e-6){
+      let T=0;for(const i of idx)T+=s[i];
+      if(Math.abs(sum)>0.1*T)return{err:`The ${nmAx} sides don't meet: they are off by ${len(Math.abs(sum))}. Check them and the In and Out corners, or leave one blank to work it out.`};
+      for(const i of idx)fill[i]=s[i]*(1-sg(i)*sum/T);
+      adj=true;notes.push(`The ${nmAx} sides were off by ${len(Math.abs(sum))}, so the gap was spread over them.`);
+    }
+  }
+  const V=[];let x=0,y=0;for(let i=0;i<n;i++){V.push([x,y]);x+=DX[H[i]]*fill[i];y+=DY[H[i]]*fill[i]}
+  return{kind:'sq',names:nm,lbl,s:fill,given:s,face:q.face,roads:[0],V,exact:!adj,adjusted:adj,diags:[],notes,inward:ni};
+}
+const sarea=P=>{let a=0;for(let i=0;i<P.length;i++){const[x1,y1]=P[i],[x2,y2]=P[(i+1)%P.length];a+=x1*y2-x2*y1}return a/2};
+const ix=(a,b,k,v)=>{const t=(v-a[k])/(b[k]-a[k]);return[a[0]+t*(b[0]-a[0]),a[1]+t*(b[1]-a[1])]};
+function clip(P,xa,xb,ya,yb){
+  const ed=[[p=>p[0]>=xa,0,xa],[p=>p[0]<=xb,0,xb],[p=>p[1]>=ya,1,ya],[p=>p[1]<=yb,1,yb]];
+  for(const[ins,k,v]of ed){const o=[];for(let i=0;i<P.length;i++){const a=P[i],b=P[(i+1)%P.length],ia=ins(a),ib=ins(b);if(ia){o.push(a);if(!ib)o.push(ix(a,b,k,v))}else if(ib)o.push(ix(a,b,k,v))}P=o;if(!P.length)break}
+  return P;
+}
+function crosses(V){
+  const n=V.length,o=(a,b,c)=>(b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]),e=1e-9;
+  for(let i=0;i<n;i++)for(let j=i+2;j<n;j++){if(i===0&&j===n-1)continue;
+    const a=V[i],b=V[(i+1)%n],c=V[j],d=V[(j+1)%n],d1=o(a,b,c),d2=o(a,b,d),d3=o(c,d,a),d4=o(c,d,b);
+    if(((d1>e&&d2<-e)||(d1<-e&&d2>e))&&((d3>e&&d4<-e)||(d3<-e&&d4>e)))return true}
+  return false;
+}
+function analyse(G){
+  const V=G.V,n=V.length,A=sarea(V);
+  if(!(A>1e-6))return{err:'These numbers fold the boundary back on itself. Check the sides and corners.'};
+  if(crosses(V))return{err:'With these numbers the boundary crosses itself. Check the sides and diagonals.'};
+  let cx=0,cy=0;for(let i=0;i<n;i++){const[x1,y1]=V[i],[x2,y2]=V[(i+1)%n],c=x1*y2-x2*y1;cx+=(x1+x2)*c;cy+=(y1+y2)*c}cx/=6*A;cy/=6*A;
+  const M=[(V[0][0]+V[1][0])/2,(V[0][1]+V[1][1])/2];let ux=cx-M[0],uy=cy-M[1];const ul=Math.hypot(ux,uy);
+  if(ul<1e-9||G.kind==='sq'){ux=0;uy=1}else{ux/=ul;uy/=ul}
+  const wx=uy,wy=-ux,dep=p=>(p[0]-M[0])*ux+(p[1]-M[1])*uy,wd=p=>(p[0]-M[0])*wx+(p[1]-M[1])*wy;
+  const Dm=Math.max(...V.map(dep));
+  const fr=[V[0],V[1],...V.slice(2).filter(p=>dep(p)<=0.15*Dm)],bk=V.slice(2).filter(p=>dep(p)>=0.6*Dm);
+  const span=P=>P.length?Math.max(...P.map(wd))-Math.min(...P.map(wd)):0;
+  const F=span(fr),B=span(bk),diff=(B-F)/Math.max(F,B,1e-9);
+  const type=Math.abs(diff)<0.03?'even':diff>0?'cow':'lion';
+  const ang=V.map((v,i)=>{const p=V[(i-1+n)%n],q=V[(i+1)%n],a=Math.atan2(p[1]-v[1],p[0]-v[0]),b=Math.atan2(q[1]-v[1],q[0]-v[0]);return(((a-b)*180/Math.PI)%360+360)%360});
+  const Dr=Math.max(...V.map(p=>p[1])),avgW=A/Dr,ratio=Math.max(Dr,avgW)/Math.min(Dr,avgW);
+  let cut=null;
+  if(G.kind==='sq'||n>=5||ang.some(a=>a>180.5)){
+    const xs=V.map(p=>p[0]),ys=V.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys),xm=(x0+x1)/2,ym=(y0+y1)/2;
+    const Q=[[x0,xm,y0,ym,225],[xm,x1,y0,ym,315],[xm,x1,ym,y1,45],[x0,xm,ym,y1,135]].map(([a,b,c,d,la])=>({la,miss:1-Math.abs(sarea(clip(V,a,b,c,d)))/((b-a)*(d-c))})).sort((p,q)=>q.miss-p.miss);
+    if(Q[0].miss>=0.2&&Q[0].miss>=2*Q[1].miss+0.05)cut=near(Q[0].la+DIRS[G.face]-270);
+  }
+  const per=G.s.reduce((a,b)=>a+b,0);
+  return{A,F,B,diff,type,ang,Dr,avgW,ratio,cut,per};
+}
+
+/* ---------- sketch ---------- */
+let cur=null;
+const r1=n=>Math.round(n*10)/10;
+function draw(){
+  const svg=$('sk'),W=svg.clientWidth,H=svg.clientHeight;
+  if(!W||!H)return;
+  if(!cur||!cur.ok){svg.innerHTML='';return}
+  const{G,Z}=cur,th=(DIRS[G.face]-270)*Math.PI/180,c=Math.cos(th),s=Math.sin(th),n=G.V.length;
+  const P=G.V.map(([x,y])=>[x*c-y*s,x*s+y*c]);
+  const xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+  const bw=Math.max(x1-x0,1e-9),bh=Math.max(y1-y0,1e-9),pad=W<380?54:64,k=Math.min((W-2*pad)/bw,(H-2*pad)/bh);
+  const ox=(W-bw*k)/2-x0*k,oy=(H+bh*k)/2+y0*k;
+  const S=P.map(([x,y])=>[ox+x*k,oy-y*k]);
+  const pt=p=>`${r1(p[0])},${r1(p[1])}`,u=(a,b)=>{const dx=b[0]-a[0],dy=b[1]-a[1],l=Math.hypot(dx,dy)||1;return[dx/l,dy/l]};
+  const anc=(nx,ny)=>`text-anchor="${nx>0.45?'start':nx<-0.45?'end':'middle'}" dominant-baseline="${ny>0.45?'hanging':ny<-0.45?'auto':'central'}"`;
+  let out='',lab='';
+  for(const r of G.roads){
+    const a=S[r],b=S[(r+1)%n],d=u(a,b),nr=[-d[1],d[0]],e=14,g=4,w=24;
+    const p1=[a[0]-d[0]*e,a[1]-d[1]*e],p2=[b[0]+d[0]*e,b[1]+d[1]*e],o=(p,t)=>[p[0]+nr[0]*t,p[1]+nr[1]*t];
+    out+=`<polygon class="rd" points="${pt(o(p1,g))} ${pt(o(p2,g))} ${pt(o(p2,g+w))} ${pt(o(p1,g+w))}"/><line class="rc" x1="${r1(o(p1,g+w/2)[0])}" y1="${r1(o(p1,g+w/2)[1])}" x2="${r1(o(p2,g+w/2)[0])}" y2="${r1(o(p2,g+w/2)[1])}"/>`;
+    let an=Math.atan2(d[1],d[0])*180/Math.PI;if(an>90)an-=180;if(an<=-90)an+=180;
+    const m=o([(a[0]+b[0])/2,(a[1]+b[1])/2],g+w/2),side=Math.hypot(b[0]-a[0],b[1]-a[1]);
+    if(side>70)out+=`<g transform="translate(${pt(m)}) rotate(${r1(an)})"><rect x="-23" y="-9" width="46" height="18" rx="3" fill="var(--road)"/><text class="rt" text-anchor="middle" dominant-baseline="central">Road</text></g>`;
+  }
+  out+=`<polygon class="pl" points="${S.map(pt).join(' ')}"/>`;
+  for(const[i,j,L]of G.diags){const a=S[i],b=S[j];out+=`<line class="dg" x1="${r1(a[0])}" y1="${r1(a[1])}" x2="${r1(b[0])}" y2="${r1(b[1])}"/>`;lab+=`<text class="dl" x="${r1((a[0]+b[0])/2)}" y="${r1((a[1]+b[1])/2)}" text-anchor="middle" dominant-baseline="central">${esc(len(L))}</text>`}
+  for(let i=0;i<n;i++){
+    const v=S[i],p=S[(i-1+n)%n],q=S[(i+1)%n],e1=u(v,p),e2=u(v,q),a=Z.ang[i];
+    let bx=e1[0]+e2[0],by=e1[1]+e2[1],bl=Math.hypot(bx,by);
+    if(bl<1e-6){bx=-e2[1];by=e2[0];bl=1}bx/=bl;by/=bl;if(a>180){bx=-bx;by=-by}
+    if(Math.abs(a-90)<0.6){const m=9,q1=[v[0]+e1[0]*m,v[1]+e1[1]*m],q2=[q1[0]+e2[0]*m,q1[1]+e2[1]*m],q3=[v[0]+e2[0]*m,v[1]+e2[1]*m];out+=`<path class="sq" d="M${pt(q1)}L${pt(q2)}L${pt(q3)}"/>`}
+    else if(Math.abs(a-270)>=0.6){const t=a<45?30:22;out+=`<text class="an" x="${r1(v[0]+bx*t)}" y="${r1(v[1]+by*t)}" text-anchor="middle" dominant-baseline="central">${G.exact?'':'≈'}${Math.round(a)}°</text>`}
+    let lx=v[0]-bx*15,ly=v[1]-by*15;
+    const rr=G.roads.find(r=>r===i||(r+1)%n===i);
+    if(rr!==undefined){const d=u(S[rr],S[(rr+1)%n]),o=rr===i?-1:1;lx=v[0]+d[0]*o*17+d[1]*7;ly=v[1]+d[1]*o*17-d[0]*7}
+    lab+=`<text class="cn" x="${r1(lx)}" y="${r1(ly)}" text-anchor="middle" dominant-baseline="central">${esc(G.names[i])}</text>`;
+  }
+  for(let i=0;i<n;i++){
+    const a=S[i],b=S[(i+1)%n],d=u(a,b),isR=G.roads.includes(i),sgn=isR?-1:1,nx=-d[1]*sgn,ny=d[0]*sgn,mx=(a[0]+b[0])/2,my=(a[1]+b[1])/2,off=isR?10:9;
+    const given=G.kind==='sq'&&G.given[i]===null;
+    lab+=`<text class="lb${isR?' in':''}" x="${r1(mx+nx*off)}" y="${r1(my+ny*off)}" ${anc(nx,ny)}>${given?'= ':''}${esc(len(G.s[i]))}</text>`;
+  }
+  const NX=W-22,NY=22;
+  out+=`<path class="na" d="M${NX} ${NY-4}l7 18-7-4.5-7 4.5z"/><text class="nt" x="${NX}" y="${NY-9}" text-anchor="middle">N</text>`;
+  const tgt=70/k/FT[st.unit],p10=10**Math.floor(Math.log10(tgt)),nice=[1,2,5,10].map(x=>x*p10).filter(x=>x<=tgt).pop()||p10,px=nice*FT[st.unit]*k;
+  out+=`<path class="sb" d="M10 ${H-16}v6h${r1(px)}v-6"/><text class="st" x="${r1(10+px+6)}" y="${H-10}">${nf(nice,2)} ${st.unit}</text>`;
+  svg.innerHTML=out+lab;
+}
+
+/* ---------- verdict text ---------- */
+const TY={
+ cow:{t:'Gaumukhi',e:'cow-faced',d:'Narrower at the road and wider at the back, like a cow’s face: narrow at the mouth, broad behind.',home:['Suited',1],shop:['Less suited',0]},
+ lion:{t:'Shermukhi',e:'lion-faced',d:'Wider at the road and narrower at the back, like a lion’s face: a broad mane in front, tapering behind.',home:['Not preferred',0],shop:['Suited',1]},
+ even:{t:'Even plot',e:'',d:'The road side and the back are within 3% of each other, so the plot is neither cow-faced nor lion-faced. Square and rectangular plots are the shape Vastu guides prefer most.',home:['Suited',1],shop:['Suited',1]}};
+function strength(Z){
+  const a=Math.abs(Z.diff),lo=Math.min(Z.F,Z.B),hi=Math.max(Z.F,Z.B);
+  if(Z.type==='even')return'Neither cow- nor lion-faced: road side and back about the same width';
+  const pct=lo>0.001?Math.round((hi/lo-1)*100):null,w=a<0.1?'Slightly':a<0.25?'Clearly':'Strongly';
+  if(Z.type==='cow')return pct===null?`${w}: the road side comes to a point`:`${w}: back is ${pct}% wider than the road side`;
+  return pct===null?`${w}: the back comes to a point`:`${w}: road side is ${pct}% wider than the back`;
+}
+function dirNote(type,face){
+  const r=DN[face];
+  if(type==='cow'){
+    if(['S','W','SW'].includes(face))return['ok',`Road on the ${r}: matches the usual rule. Guides favour cow-faced plots with the road on the south or west, so the wide back reaches toward the north-east.`];
+    if(['N','E','NE'].includes(face))return['warn',`Road on the ${r}: guides warn against this. They favour cow-faced plots with the road on the south or west, so the wide back reaches toward the north-east; here the narrow end faces that way.`];
+    return['info',`Road on the ${r}: the usual rule for cow-faced plots (road on the south or west) doesn't clearly cover this direction.`];
+  }
+  if(type==='lion'){
+    if(['N','E','NE'].includes(face))return['ok',`Road on the ${r}: matches the usual rule. Guides favour lion-faced plots with the road on the north or east.`];
+    if(['S','W','SW'].includes(face))return['warn',`Road on the ${r}: guides favour lion-faced plots with the road on the north or east instead.`];
+    return['info',`Road on the ${r}: the usual rule for lion-faced plots (road on the north or east) doesn't clearly cover this direction.`];
+  }
+  return null;
+}
+function checks(G,Z){
+  const c=[],n=G.V.length,dn=G.inward?null:dirNote(Z.type,G.face);
+  if(dn)c.push(dn);
+  if(G.kind==='sq')c.push(G.inward?['warn',`Stepped plot with ${G.inward} inward corner${G.inward>1?'s':''}. Vastu judges such plots mainly by which corner is cut or extended, not as cow- or lion-faced.`]:['ok','All four corners are square.']);
+  else if(n===3)c.push(['warn','Three-cornered plot. Many Vastu guides advise against triangular plots.']);
+  else if(Z.ang.some(a=>a>180.5))c.push(['warn','The plot has an inward corner. Guides prefer plots with four square corners.']);
+  else{const off=Math.max(...Z.ang.map(a=>Math.abs(a-90))),mn=Math.round(Math.min(...Z.ang)),mx=Math.round(Math.max(...Z.ang));
+    c.push(!G.exact?['info',`Corners can’t be known from the sides alone; the sketch assumes about ${mn}° to ${mx}°. Add ${n>4?'the diagonals':'a diagonal'} to check them against the square (90°) corners guides prefer.`]:off<=3?['ok','Corners are within 3° of square, as guides prefer.']:['warn',`Corners run from ${mn}° to ${mx}°. Guides prefer square (90°) corners.`])}
+  c.push(Z.ratio<=2.0001?['ok',`The long way is about ${nf(Z.ratio,1)} times the short way, within the 1 : 2 that guides advise.`]:['warn',`The long way is about ${nf(Z.ratio,1)} times the short way, longer than the 1 : 2 that guides advise.`]);
+  if(Z.cut)c.push(Z.cut==='NE'?['warn','The North-East corner is cut. Guides call a north-east cut inauspicious.']:['info',`The ${DN[Z.cut]} corner is cut. Vastu judges a cut corner by its direction, so ask a Vastu expert about this one.`]);
+  return c;
+}
+
+/* ---------- output ---------- */
+function headArea(A){
+  if(A>=43560/4)return`${fU(A/43560)} acres · ${fU(A/1089)} guntha · ${fU(A/435.6)} cents`;
+  return`${fU(A/9)} sq yd · ${fU(A/10.76391041671)} sq m · ${fU(A/435.6)} cents`;
+}
+function compute(){
+  const G=build();
+  if(G.V){const Z=analyse(G);cur=Z.err?{ok:false,msg:Z.err,bad:true}:{ok:true,G,Z}}
+  else cur={ok:false,msg:G.err||G.empty,bad:!!G.err};
+  renderOut();save();
+}
+function renderOut(){
+  const ok=cur.ok,msg=$('msg');
+  $('ans').textContent=ok?`${fA(cur.Z.A)} sq ft`:'–';
+  $('sub').textContent=ok?headArea(cur.Z.A):'';
+  const bd=$('badge');bd.hidden=!ok;
+  if(ok){const G=cur.G;bd.textContent=G.adjusted?'Adjusted to close':G.exact?'Exact shape':'Estimated shape';bd.className='badge'+(G.exact?'':' est')}
+  msg.hidden=ok;msg.className='msg'+(cur.bad?' bad':'');
+  if(!ok)msg.innerHTML=`<b>${cur.bad?'Can’t draw this plot':'Waiting for numbers'}</b><span>${esc(cur.msg)}</span>`;
+  draw();
+  const pill=$('pill'),vc=$('vc');pill.hidden=!ok;
+  if(ok){
+    const{G,Z}=cur,T=TY[Z.type];
+    $('sk').setAttribute('aria-label',`Sketch: ${G.V.length}-sided plot, ${fA(Z.A)} sq ft, ${T.t}, road on the ${DN[G.face]}`);
+    pill.className='pill t-'+Z.type;
+    pill.innerHTML=`${ICON[Z.type]}<span><b>${T.t}${Z.type==='even'?'':' · '+T.e}</b><small>${esc(strength(Z))}</small></span>`;
+    const mx=Math.max(Z.F,Z.B)||1;
+    vc.className='vc t-'+Z.type;
+    vc.innerHTML=`<div class="vh2">${ICON[Z.type]}<div><h3>${T.t}${Z.type==='even'?'':' · '+T.e}</h3><p>${esc(strength(Z))}</p></div></div>
+      <div class="vb"><p>${T.d}</p>
+      <div class="bars"><div class="bar"><span>At the road</span><i style="--w:${(Z.F/mx*100).toFixed(1)}%"></i><b>${nf(toU(Z.F),1)} ${st.unit}</b></div><div class="bar"><span>At the back</span><i style="--w:${(Z.B/mx*100).toFixed(1)}%"></i><b>${nf(toU(Z.B),1)} ${st.unit}</b></div></div>
+      <div class="uses"><div class="use ${T.home[1]?'uy':'un'}"><span>For a home</span><b>${T.home[0]}</b></div><div class="use ${T.shop[1]?'uy':'un'}"><span>For a shop or office</span><b>${T.shop[0]}</b></div></div>
+      <ul class="chk">${checks(G,Z).map(([k,t])=>`<li class="${k}">${MARK[k]}<span><span class="vh">${MW[k]}: </span>${esc(t)}</span></li>`).join('')}</ul>
+      <p class="fine">Widths are measured square to the plot’s depth, so a slanted side doesn’t count as extra width. Vastu is traditional guidance; for a big decision, ask a Vastu consultant you trust.</p></div>`;
+    $('ut').innerHTML=AU.map(([nmU,sh,f])=>`<tr><td>${nmU}</td><td class="n">${fU(Z.A/f)} ${sh}</td></tr>`).join('')+
+      `<tr><td>Boundary length <small>(for a wall or fence)</small></td><td class="n">${esc(len(Z.per))}</td></tr><tr><td>Depth from the road</td><td class="n">${esc(len(Z.Dr))}</td></tr>`;
+    const how=[];
+    if(G.kind==='sq')how.push('Walked round the boundary from corner A, turning a square corner at each point: left at an "Out" corner, right at an "In" corner.');
+    else if(G.diags.length)how.push(`Split into ${G.diags.length+1} triangles from corner ${G.names[G.diags[0][0]]} using your diagonal${G.diags.length>1?'s':''}. Each triangle is fixed by its three sides, and their areas are added.`);
+    else if(G.V.length===3)how.push('A triangle is fixed by its three sides, so the shape and area are exact.');
+    else how.push(`With only the sides, the corners are not fixed: the same sides can lean into many shapes. The sketch uses the shape whose corners all touch one circle. That is the largest area these sides can hold, and exact for squares, rectangles and other balanced plots. If the corners are far from square, the real area is smaller, so add the diagonal${G.V.length>4?'s':''} for the exact figure.`);
+    if(G.partial)how.push('Some diagonals are blank, so none were used. Fill all of them for the exact shape.');
+    if(G.notes)how.push(...G.notes);
+    if(G.kind==='four'){const s=G.s,avg=(s[0]+s[2])/2*((s[1]+s[3])/2);how.push(`The quick method many brokers use, average of opposite sides multiplied, gives ${fA(avg)} sq ft. It overstates plots with slanted corners.`)}
+    how.push('Cow or lion is read from the width at the road against the width at the back. Within 3% counts as even.');
+    $('how').innerHTML=how.map(t=>`<li>${esc(t)}</li>`).join('');
+  }else{
+    vc.className='';vc.innerHTML=`<p class="hint">The answer shows here once the plot can be drawn.</p>`;
+    $('ut').innerHTML='';$('how').innerHTML=`<li>Type the sides above. The area and sketch update as you type.</li>`;
+  }
+  if(st.mode==='sq')for(let i=0;i<st.sq.n;i++){const el=$('qs'+i);if(el)el.placeholder=ok&&cur.G.given[i]===null?'= '+plain(toU(cur.G.s[i])):'Length'}
+  $('mA').textContent=ok?`${fA(cur.Z.A)} sq ft`:'Plot area';
+  $('mB').textContent=ok?(cur.Z.type==='even'?'Even plot':TY[cur.Z.type].t+' · '+TY[cur.Z.type].e):'';
+  const wa=$('wa'),txt=summary();wa.href=txt?'https://wa.me/?text='+encodeURIComponent(txt):'#';wa.setAttribute('aria-disabled',txt?'false':'true');
+  $('cpa').setAttribute('aria-disabled',txt?'false':'true');$('svs').setAttribute('aria-disabled',txt?'false':'true');
+}
+function summary(){
+  if(!cur||!cur.ok)return'';
+  const{G,Z}=cur,T=TY[Z.type];
+  const sides=G.s.map((x,i)=>`${G.lbl[i]} ${len(x)}${G.roads.includes(i)?' (road)':''}`).join(' · ');
+  return[`Plot area: ${fA(Z.A)} sq ft (${headArea(Z.A)})`,`Sides: ${sides}`,...G.diags.map(([i,j,L])=>`Diagonal ${G.names[i]} to ${G.names[j]}: ${len(L)}`),
+    `Shape: ${Z.type==='even'?'Even plot':`${T.t} (${T.e})`}. ${strength(Z)}.`,`Road on the ${DN[G.face]}`,
+    G.exact?(G.adjusted?'':'Exact shape'):'Estimated shape: corners assumed balanced'].filter(Boolean).join('\n');
+}
+
+/* ---------- inputs ---------- */
+const chip=(g,v,label,on,aria)=>`<button type="button" class="chip" data-g="${g}" data-v="${v}" aria-pressed="${on}"${aria?` aria-label="${aria}"`:''}>${label}</button>`;
+function roadIcon(){
+  const f=st.four,R={N:'x="10" y="2" width="44" height="8"',S:'x="10" y="54" width="44" height="8"',W:'x="2" y="10" width="8" height="44"',E:'x="54" y="10" width="8" height="44"'};
+  return`<svg viewBox="0 0 64 64"><rect x="14" y="14" width="36" height="36" rx="2" fill="var(--plot)" stroke="var(--plot-ln)" stroke-width="2"/>${[f.road,f.road2].filter(Boolean).map(d=>`<rect ${R[d]} rx="2" fill="var(--road)"/>`).join('')}<text x="32" y="37" text-anchor="middle" font-size="12" font-weight="800" fill="var(--plot-ln)">N↑</text></svg>`;
+}
+function renderInputs(){
+  for(const b of $('seg').children)b.setAttribute('aria-pressed',b.dataset.m===st.mode);
+  $('pFour').hidden=st.mode!=='four';$('pMany').hidden=st.mode!=='many';$('pSq').hidden=st.mode!=='sq';
+  $('unit').value=st.unit;
+  const f=st.four;
+  for(const k of FOUR)$('f'+k).value=f[k];$('fD').value=f.diag;$('dk').value=f.dk;
+  $('roadC').innerHTML=CARD.map(d=>chip('road',d,DN[d],f.road===d)).join('');
+  $('road2C').innerHTML=chip('road2','','None',!f.road2)+CARD.filter(d=>d!==f.road).map(d=>chip('road2',d,DN[d],f.road2===d)).join('');
+  $('cC').innerHTML=roadIcon();
+  const m=st.many,nm=LET;
+  $('mN').textContent=m.n;$('mMinus').disabled=m.n<=3;$('mPlus').disabled=m.n>=10;
+  $('mFace').innerHTML=FACE8.map(d=>chip('mface',d,d,m.face===d,DN[d])).join('');
+  $('mRows').innerHTML=m.s.map((v,i)=>`<div class="row"><label for="ms${i}"><b>Side ${i+1}</b><small>${nm[i]} to ${nm[(i+1)%m.n]}${i===0?' · along the road':''}</small></label><input class="in" id="ms${i}" data-g="ms" data-i="${i}" inputmode="decimal" autocomplete="off" placeholder="Length" value="${esc(v)}"></div>`).join('');
+  $('mDiagW').hidden=m.n<4;
+  $('mDiag').innerHTML=m.d.map((v,i)=>`<div class="row"><label for="md${i}"><b>A to ${nm[i+2]}</b><small>corner to corner</small></label><input class="in" id="md${i}" data-g="md" data-i="${i}" inputmode="decimal" autocomplete="off" placeholder="Length" value="${esc(v)}"></div>`).join('');
+  const q=st.sq;
+  $('qN').textContent=q.n;$('qMinus').disabled=q.n<=4;$('qPlus').disabled=q.n>=12;
+  $('qFace').innerHTML=CARD.map(d=>chip('qface',d,DN[d],q.face===d)).join('');
+  $('qRows').innerHTML=q.s.map((v,i)=>{const e=nm[(i+1)%q.n];return`<div class="row r3"><label for="qs${i}"><b>Side ${i+1}</b><small>${nm[i]} to ${e}${i===0?' · road':''}</small></label><input class="in" id="qs${i}" data-g="qs" data-i="${i}" inputmode="decimal" autocomplete="off" placeholder="Length" value="${esc(v)}"><div class="io" role="group" aria-label="Corner ${e}"><span aria-hidden="true">${e}</span><button type="button" data-g="qt" data-i="${i}" data-v="o" aria-pressed="${q.t[i]==='o'}">Out</button><button type="button" data-g="qt" data-i="${i}" data-v="i" aria-pressed="${q.t[i]==='i'}">In</button></div></div>`}).join('');
+  $('exs').innerHTML=EX.map((e,i)=>`<button type="button" class="chip" data-g="ex" data-v="${i}">${esc(e[0])}</button>`).join('');
+}
+function setN(g,d){
+  if(g==='m'){const m=st.many;m.n=Math.min(10,Math.max(3,m.n+d))}else{const q=st.sq;q.n=Math.min(12,Math.max(4,q.n+d))}
+  fix();renderInputs();compute();
+}
+const scr=$('scr');
+scr.addEventListener('input',e=>{
+  const t=e.target,g=t.dataset.g;if(!g)return;
+  if(g==='f')st.four[t.dataset.k]=t.value;
+  else if(g==='ms')st.many.s[+t.dataset.i]=t.value;
+  else if(g==='md')st.many.d[+t.dataset.i]=t.value;
+  else if(g==='qs')st.sq.s[+t.dataset.i]=t.value;
+  compute();
+});
+scr.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.m){st.mode=b.dataset.m;renderInputs();compute();return}
+  const g=b.dataset.g,v=b.dataset.v;if(!g)return;
+  if(g==='road'){st.four.road=v;if(st.four.road2===v)st.four.road2=''}
+  else if(g==='road2')st.four.road2=v;
+  else if(g==='mface')st.many.face=v;
+  else if(g==='qface')st.sq.face=v;
+  else if(g==='qt')st.sq.t[+b.dataset.i]=v;
+  else if(g==='ex'){const x=clone(EX[+v][1]);st.mode=x.mode;st.unit=x.unit;st[x.mode]=x[x.mode];fix();toast(`Example: ${EX[+v][0]}`)}
+  else return;
+  renderInputs();compute();
+});
+$('mMinus').addEventListener('click',()=>setN('m',-1));$('mPlus').addEventListener('click',()=>setN('m',1));
+$('qMinus').addEventListener('click',()=>setN('q',-2));$('qPlus').addEventListener('click',()=>setN('q',2));
+$('dk').addEventListener('change',e=>{st.four.dk=e.target.value;compute()});
+$('unit').addEventListener('change',e=>{
+  const old=st.unit,nu=e.target.value,cv=s=>{const v=pl(s);return v>0?String(+(v/FT[nu]).toFixed(3)):s};
+  const f=st.four;for(const k of [...FOUR,'diag'])f[k]=cv(f[k]);
+  st.many.s=st.many.s.map(cv);st.many.d=st.many.d.map(cv);st.sq.s=st.sq.s.map(cv);
+  st.unit=nu;if(old!==nu)toast(`Sides now in ${nu==='ft'?'feet':nu==='m'?'metres':'yards'}`);renderInputs();compute();
+});
+$('clr').addEventListener('click',()=>{
+  if(st.mode==='four'){const f=st.four;for(const k of FOUR)f[k]='';f.diag=''}
+  else if(st.mode==='many'){st.many.s=st.many.s.map(()=>'');st.many.d=st.many.d.map(()=>'')}
+  else st.sq.s=st.sq.s.map(()=>'');
+  renderInputs();compute();toast('Cleared');scr.scrollTo({top:0});
+});
+let tt;function toast(t){const el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('on'),1800)}
+$('cpa').addEventListener('click',async()=>{const t=summary();if(!t)return;try{await navigator.clipboard.writeText(t);toast('Copied')}catch(e){toast('Copy is blocked here')}});
+$('wa').addEventListener('click',e=>{if(!summary())e.preventDefault()});
+const inFrame=(()=>{try{return window.self!==window.top}catch(e){return true}})();
+$('svs').hidden=inFrame;
+$('svs').addEventListener('click',async()=>{
+  if(!cur||!cur.ok)return;
+  try{
+    const svg=$('sk'),W=svg.clientWidth,H=svg.clientHeight,cl=svg.cloneNode(true),src=svg.querySelectorAll('*'),dst=cl.querySelectorAll('*');
+    src.forEach((el,i)=>{const c=getComputedStyle(el);dst[i].setAttribute('style',`fill:${c.fill};fill-opacity:${c.fillOpacity};stroke:${c.stroke};stroke-width:${c.strokeWidth};stroke-dasharray:${c.strokeDasharray};opacity:${c.opacity};paint-order:${c.paintOrder};font:${c.fontWeight} ${c.fontSize} Arial,sans-serif`)});
+    cl.setAttribute('xmlns','http://www.w3.org/2000/svg');cl.setAttribute('width',W);cl.setAttribute('height',H);cl.removeAttribute('class');
+    const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(cl)],{type:'image/svg+xml'}));
+    const img=new Image();await new Promise((ok,no)=>{img.onload=ok;img.onerror=no;img.src=url});
+    const sc=2,top=56,cv=document.createElement('canvas');cv.width=W*sc;cv.height=(H+top)*sc;const x=cv.getContext('2d');x.scale(sc,sc);
+    const cs=getComputedStyle($('band'));x.fillStyle=cs.backgroundColor;x.fillRect(0,0,W,H+top);x.fillStyle=getComputedStyle($('ans')).color;
+    x.font='800 22px Arial,sans-serif';x.fillText(`${fA(cur.Z.A)} sq ft`,12,26);x.font='600 14px Arial,sans-serif';
+    x.fillText(cur.Z.type==='even'?'Even plot':`${TY[cur.Z.type].t} (${TY[cur.Z.type].e}) · road on the ${DN[cur.G.face]}`,12,46);
+    x.drawImage(img,0,top,W,H);URL.revokeObjectURL(url);
+    const blob=await new Promise(r=>cv.toBlob(r,'image/png')),file=new File([blob],'plot-sketch.png',{type:'image/png'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'Plot sketch'});return}
+    const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='plot-sketch.png';document.body.appendChild(a);a.click();a.remove();toast('Sketch saved');
+  }catch(e){if(e&&e.name!=='AbortError')toast('Could not save the sketch here')}
+});
+const band=$('band'),mini=$('mini');
+scr.addEventListener('scroll',()=>mini.classList.toggle('on',scr.scrollTop>band.offsetHeight-60),{passive:true});
+const ro=new ResizeObserver(()=>draw());ro.observe($('sk'));
+renderInputs();compute();
+}
+</script>
+</body>
+</html>
